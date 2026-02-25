@@ -1,0 +1,6 @@
+node_modules
+.next
+out
+.env*.local
+*.log\n# Added by NFXinit\nnode_modules/\n.next/\ndist/\nbuild/\n.env.*\n.DS_Store\ndebug_*.txt\ntsconfig.tsbuildinfo\n
+\n# Added by NFXinit self-heal\nvenv/\n.venv/\n__pycache__/\n*.pyc\ndb.sqlite3\n

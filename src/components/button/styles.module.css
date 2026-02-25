@@ -1,0 +1,19 @@
+.button {
+  @apply py-2 px-4 rounded;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  @apply bg-blue-600;
+}
+
+.button:active {
+  @apply bg-blue-800;
+}
+
+.button:focus {
+  @apply outline-none ring-2 ring-blue-300;
+}

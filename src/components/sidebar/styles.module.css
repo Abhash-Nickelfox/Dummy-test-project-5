@@ -1,0 +1,21 @@
+.sidebar {
+  @apply flex flex-col h-screen p-4;
+  background-color: #f7f7f7;
+  border-right: 1px solid #ddd;
+}
+
+.sidebarHeader {
+  @apply text-lg font-bold mb-4;
+}
+
+.sidebarItem {
+  @apply py-2 hover:bg-gray-100;
+}
+
+.sidebarItemActive {
+  @apply bg-gray-100;
+}
+
+.sidebarFooter {
+  @apply mt-auto;
+}
