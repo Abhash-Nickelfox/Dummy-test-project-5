@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+venv
+.env
+db.sqlite3
+*.log
+staticfiles
+media
+.DS_Store\n# Added by NFXinit\nnode_modules/\n.next/\ndist/\nbuild/\n.env.*\ndebug_*.txt\ntsconfig.tsbuildinfo\n
+\n# Added by NFXinit self-heal\nvenv/\n.venv/\n__pycache__/\n
